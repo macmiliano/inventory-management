@@ -1,0 +1,6 @@
+# Build / test artifacts
+*.~lock.*#
+__pycache__/
+small*.xlsx
+bounded.xlsx
+test_*.xlsx
